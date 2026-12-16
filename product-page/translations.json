@@ -1,0 +1,38 @@
+{
+  "lilt-cli": {
+    "slug": "lilt-cli",
+    "repo": "lilt-cli",
+    "defaultLanguage": "zh",
+    "zh": {
+      "name": "Lilt",
+      "kind": "Python 终端界面工具库",
+      "summary": "让终端输出更清晰、更有表现力。",
+      "description": "基于 Rich 的 Python 工具集合，通过 RichToolbox 使用日志、进度条、表格、仪表盘等能力。它是供应用调用的库，不是独立的 lilt 命令。",
+      "features": [
+        "彩色日志与日志轮转",
+        "进度条、表格、加载动画与仪表盘",
+        "保留 rich_utils 导入路径；需要 Python 3.12+"
+      ],
+      "commandLabel": "克隆源码并以可编辑模式安装"
+    },
+    "en": {
+      "name": "Lilt",
+      "kind": "Python terminal UI utilities",
+      "summary": "More clarity and expression in the terminal.",
+      "description": "A collection of Rich-based Python utilities accessed through RichToolbox, including logs, progress bars, tables, and dashboards. It is an application library, not a standalone lilt command.",
+      "features": [
+        "Colorful logging and log rotation",
+        "Progress bars, tables, spinners, and dashboards",
+        "Unchanged rich_utils imports; Python 3.12+"
+      ],
+      "commandLabel": "Clone the source and install in editable mode"
+    },
+    "command": "git clone https://github.com/fzf54122/lilt-cli.git\ncd lilt-cli\npip install -e .",
+    "docs": "https://github.com/fzf54122/lilt-cli/blob/master/README.md",
+    "release": null,
+    "preserve": [
+      "rich_utils",
+      "RichToolbox"
+    ]
+  }
+}
