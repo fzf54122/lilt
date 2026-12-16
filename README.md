@@ -95,7 +95,7 @@ rich_utils/
 
 ```bash
 # Clone the project
-git clone https://github.com/fzf54122/rich-utils.git
+git clone https://github.com/fzf54122/lilt-cli.git
 cd rich-utils
 
 # Install dependencies
