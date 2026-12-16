@@ -5,7 +5,7 @@
   "legacySlug": "rich-utils",
   "legacyHash": "rich-utils",
   "kind": "Python CLI library",
-  "summary": "Give terminal output useful shape and color.",
+  "summary": "Clearer output. More character.",
   "description": "Lilt is a Rich-based Python utility library for adding readable logs, progress bars, tables, and dashboards to your application through RichToolbox. It is a library to import, not a standalone lilt command.",
   "color": "#f3d47c",
   "screen": "lilt",
@@ -21,7 +21,7 @@
   "zh": {
     "name": "Lilt",
     "kind": "Python 终端界面工具库",
-    "summary": "让终端输出更清晰、更有表现力。",
+    "summary": "终端输出，清晰有章法。",
     "description": "基于 Rich 的 Python 工具集合，通过 RichToolbox 使用日志、进度条、表格、仪表盘等能力。它是供应用调用的库，不是独立的 lilt 命令。",
     "features": [
       "彩色日志与日志轮转",
@@ -33,7 +33,7 @@
   "en": {
     "name": "Lilt",
     "kind": "Python terminal UI utilities",
-    "summary": "More clarity and expression in the terminal.",
+    "summary": "Clearer output. More character.",
     "description": "A collection of Rich-based Python utilities accessed through RichToolbox, including logs, progress bars, tables, and dashboards. It is an application library, not a standalone lilt command.",
     "features": [
       "Colorful logging and log rotation",
@@ -51,7 +51,7 @@
     "zh": {
       "name": "Lilt",
       "kind": "Python 终端界面工具库",
-      "summary": "让终端输出更清晰、更有表现力。",
+      "summary": "终端输出，清晰有章法。",
       "description": "基于 Rich 的 Python 工具集合，通过 RichToolbox 使用日志、进度条、表格、仪表盘等能力。它是供应用调用的库，不是独立的 lilt 命令。",
       "features": [
         "彩色日志与日志轮转",
@@ -63,7 +63,7 @@
     "en": {
       "name": "Lilt",
       "kind": "Python terminal UI utilities",
-      "summary": "More clarity and expression in the terminal.",
+      "summary": "Clearer output. More character.",
       "description": "A collection of Rich-based Python utilities accessed through RichToolbox, including logs, progress bars, tables, and dashboards. It is an application library, not a standalone lilt command.",
       "features": [
         "Colorful logging and log rotation",

@@ -6,7 +6,7 @@
     "zh": {
       "name": "Lilt",
       "kind": "Python 终端界面工具库",
-      "summary": "让终端输出更清晰，也更有章法。",
+      "summary": "终端输出，清晰有章法。",
       "description": "Lilt 是基于 Rich 的 Python 工具库，可通过 RichToolbox 为应用加入易读日志、进度条、表格和仪表盘。它供项目导入使用，并非独立的 lilt 命令。",
       "features": [
         "彩色日志与日志轮转",
@@ -41,7 +41,7 @@
     "en": {
       "name": "Lilt",
       "kind": "Python terminal UI utilities",
-      "summary": "Give terminal output useful shape and color.",
+      "summary": "Clearer output. More character.",
       "description": "Lilt is a Rich-based Python utility library for adding readable logs, progress bars, tables, and dashboards to your application through RichToolbox. It is a library to import, not a standalone lilt command.",
       "features": [
         "Colorful logging and log rotation",
