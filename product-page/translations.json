@@ -2,7 +2,7 @@
   "lilt-cli": {
     "slug": "lilt-cli",
     "repo": "lilt-cli",
-    "defaultLanguage": "zh",
+    "defaultLanguage": "en",
     "zh": {
       "name": "Lilt",
       "kind": "Python 终端界面工具库",
