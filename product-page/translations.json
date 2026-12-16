@@ -13,7 +13,30 @@
         "进度条、表格、加载动画与仪表盘",
         "保留 rich_utils 导入路径；需要 Python 3.12+"
       ],
-      "commandLabel": "克隆源码并以可编辑模式安装"
+      "commandLabel": "克隆源码并以可编辑模式安装",
+      "operations": [
+        {
+          "id": "logs",
+          "title": "让日志层次清晰",
+          "body": "创建日志工具，通过明确的级别输出消息。",
+          "code": "from rich_utils import RichToolbox\n\nlogger = RichToolbox('log')\nlogger.handle('Import started', level='info')\nlogger.handle('Review skipped rows', level='warning')",
+          "note": "安装包后在 Python 环境运行。这里展示输入代码，不是录制输出。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "table",
+          "title": "展示结构化记录",
+          "body": "创建表格工具并传入列标题与数据行。",
+          "code": "from rich_utils import RichToolbox\n\ntable = RichToolbox('table')\ntable.handle(headers=['Name', 'Role'],\n             rows=[['Alice', 'Engineer'], ['Bob', 'Designer']])",
+          "note": "姓名为演示数据，请将列标题和数据行替换为应用中的实际记录。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "progress",
+          "title": "展示有界任务进度",
+          "body": "处理已知数量的项目时使用进度工具。",
+          "code": "from rich_utils import RichToolbox\n\nprogress = RichToolbox('progress')\nfor i in range(10):\n    progress.handle(total=10, message=f'Progress: {i+1}/10')",
+          "note": "将 handle 调用接入真实工作循环；本网站不模拟已完成的任务。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        }
+      ]
     },
     "en": {
       "name": "Lilt",
@@ -25,7 +48,30 @@
         "Progress bars, tables, spinners, and dashboards",
         "Unchanged rich_utils imports; Python 3.12+"
       ],
-      "commandLabel": "Clone the source and install in editable mode"
+      "commandLabel": "Clone the source and install in editable mode",
+      "operations": [
+        {
+          "id": "logs",
+          "title": "Give logs a readable hierarchy",
+          "body": "Create the log handler and pass a message with an explicit level.",
+          "code": "from rich_utils import RichToolbox\n\nlogger = RichToolbox('log')\nlogger.handle('Import started', level='info')\nlogger.handle('Review skipped rows', level='warning')",
+          "note": "Run in your Python environment after installing the package. The snippet is input code, not captured output. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "table",
+          "title": "Show structured records",
+          "body": "Create a table handler and provide column headers and rows.",
+          "code": "from rich_utils import RichToolbox\n\ntable = RichToolbox('table')\ntable.handle(headers=['Name', 'Role'],\n             rows=[['Alice', 'Engineer'], ['Bob', 'Designer']])",
+          "note": "Sample names are demonstration data. Replace headers and rows with your own application records. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "progress",
+          "title": "Report a bounded operation",
+          "body": "Use the progress handler while processing a known number of items.",
+          "code": "from rich_utils import RichToolbox\n\nprogress = RichToolbox('progress')\nfor i in range(10):\n    progress.handle(total=10, message=f'Progress: {i+1}/10')",
+          "note": "Integrate handle calls with your real work loop; the website does not simulate completed jobs. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        }
+      ]
     },
     "command": "git clone https://github.com/fzf54122/lilt-cli.git\ncd lilt-cli\npip install -e .",
     "docs": "https://github.com/fzf54122/lilt-cli/blob/master/README.md",
