@@ -1,40 +1,40 @@
 {
-  "lilt-cli": {
-    "slug": "lilt-cli",
-    "repo": "lilt-cli",
+  "lilt": {
+    "slug": "lilt",
+    "repo": "lilt",
     "defaultLanguage": "en",
     "zh": {
       "name": "Lilt",
       "kind": "Python 终端界面工具库",
       "summary": "终端输出，清晰有章法。",
-      "description": "Lilt 是基于 Rich 的 Python 工具库，可通过 RichToolbox 为应用加入易读日志、进度条、表格和仪表盘。它供项目导入使用，并非独立的 lilt 命令。",
+      "description": "通过统一的 RichToolbox 入口，为 Python 应用加入分级日志、表格和仪表盘。基于 Rich 渲染，让终端信息更容易阅读。",
       "features": [
         "彩色日志与日志轮转",
         "进度条、表格、加载动画与仪表盘",
-        "保留 rich_utils 导入路径；需要 Python 3.12+"
+        "作为库导入 rich_utils 使用；需要 Python 3.12+"
       ],
       "commandLabel": "克隆源码并以可编辑模式安装",
       "operations": [
         {
           "id": "logs",
-          "title": "让日志层次清晰",
-          "body": "创建日志工具，通过明确的级别输出消息。",
-          "code": "from rich_utils import RichToolbox\n\nlogger = RichToolbox('log')\nlogger.handle('Import started', level='info')\nlogger.handle('Review skipped rows', level='warning')",
-          "note": "安装包后在 Python 环境运行。这里展示输入代码，不是录制输出。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "title": "配置日志级别",
+          "body": "通过日志配置选择级别，再创建日志工具输出消息。",
+          "code": "from rich_utils import RichToolbox\nfrom rich_utils.config import RichConfig\n\nconfig = RichConfig()\nconfig.get_logger_config()['level'] = 'warning'\nlogger = RichToolbox('log', config)\nlogger.handle('请检查跳过的行')",
+          "note": "当前日志处理器使用配置中的 level，而非每次 handle 调用传入的级别。"
         },
         {
           "id": "table",
           "title": "展示结构化记录",
           "body": "创建表格工具并传入列标题与数据行。",
-          "code": "from rich_utils import RichToolbox\n\ntable = RichToolbox('table')\ntable.handle(headers=['Name', 'Role'],\n             rows=[['Alice', 'Engineer'], ['Bob', 'Designer']])",
-          "note": "姓名为演示数据，请将列标题和数据行替换为应用中的实际记录。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "code": "from rich_utils import RichToolbox\n\ntable = RichToolbox('table')\ntable.handle(headers=['姓名', '角色'],\n             rows=[['小林', '工程师'], ['小陈', '设计师']])",
+          "note": "headers 定义列标题，rows 提供字符串数据行。"
         },
         {
           "id": "progress",
-          "title": "展示有界任务进度",
-          "body": "处理已知数量的项目时使用进度工具。",
-          "code": "from rich_utils import RichToolbox\n\nprogress = RichToolbox('progress')\nfor i in range(10):\n    progress.handle(total=10, message=f'Progress: {i+1}/10')",
-          "note": "将 handle 调用接入真实工作循环；本网站不模拟已完成的任务。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "title": "预览进度条渲染",
+          "body": "用一次调用查看进度组件的自动递增显示。",
+          "code": "from rich_utils import RichToolbox\n\nprogress = RichToolbox('progress')\nprogress.handle(total=10, interval=0.1)",
+          "note": "当前处理器会阻塞并按固定步长自动推进，不追踪外部任务的实际完成量。"
         }
       ]
     },
@@ -42,40 +42,53 @@
       "name": "Lilt",
       "kind": "Python terminal UI utilities",
       "summary": "Clearer output. More character.",
-      "description": "Lilt is a Rich-based Python utility library for adding readable logs, progress bars, tables, and dashboards to your application through RichToolbox. It is a library to import, not a standalone lilt command.",
+      "description": "Add leveled logs, tables, and dashboards to Python applications through one RichToolbox entry point. Rich-powered rendering makes terminal information easier to read.",
       "features": [
         "Colorful logging and log rotation",
         "Progress bars, tables, spinners, and dashboards",
-        "Unchanged rich_utils imports; Python 3.12+"
+        "Import as rich_utils; requires Python 3.12+"
       ],
       "commandLabel": "Clone the source and install in editable mode",
       "operations": [
         {
           "id": "logs",
-          "title": "Give logs a readable hierarchy",
-          "body": "Create the log handler and pass a message with an explicit level.",
-          "code": "from rich_utils import RichToolbox\n\nlogger = RichToolbox('log')\nlogger.handle('Import started', level='info')\nlogger.handle('Review skipped rows', level='warning')",
-          "note": "Run in your Python environment after installing the package. The snippet is input code, not captured output. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "title": "Configure log severity",
+          "body": "Choose a severity in the logger configuration, then create the handler and write a message.",
+          "code": "from rich_utils import RichToolbox\nfrom rich_utils.config import RichConfig\n\nconfig = RichConfig()\nconfig.get_logger_config()['level'] = 'warning'\nlogger = RichToolbox('log', config)\nlogger.handle('Review skipped rows')",
+          "note": "The current handler uses the configured level, not a level passed to each handle call."
         },
         {
           "id": "table",
           "title": "Show structured records",
           "body": "Create a table handler and provide column headers and rows.",
           "code": "from rich_utils import RichToolbox\n\ntable = RichToolbox('table')\ntable.handle(headers=['Name', 'Role'],\n             rows=[['Alice', 'Engineer'], ['Bob', 'Designer']])",
-          "note": "Sample names are demonstration data. Replace headers and rows with your own application records. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "note": "Use headers for column titles and rows for string-valued records."
         },
         {
           "id": "progress",
-          "title": "Report a bounded operation",
-          "body": "Use the progress handler while processing a known number of items.",
-          "code": "from rich_utils import RichToolbox\n\nprogress = RichToolbox('progress')\nfor i in range(10):\n    progress.handle(total=10, message=f'Progress: {i+1}/10')",
-          "note": "Integrate handle calls with your real work loop; the website does not simulate completed jobs. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "title": "Preview progress rendering",
+          "body": "See the progress component advance automatically with a single call.",
+          "code": "from rich_utils import RichToolbox\n\nprogress = RichToolbox('progress')\nprogress.handle(total=10, interval=0.1)",
+          "note": "The current handler blocks and advances in fixed steps; it does not track completion of external work."
         }
       ]
     },
-    "command": "git clone https://github.com/fzf54122/lilt-cli.git\ncd lilt-cli\npip install -e .",
-    "docs": "https://github.com/fzf54122/lilt-cli/blob/master/README.md",
-    "release": null,
+    "command": "git clone https://github.com/fzf54122/lilt.git\ncd lilt\npip install -e .",
+    "setupMethods": [
+      {
+        "id": "source",
+        "label": {
+          "zh": "源码安装",
+          "en": "Install from source"
+        },
+        "code": "git clone https://github.com/fzf54122/lilt.git\ncd lilt\npip install -e .",
+        "hint": {
+          "zh": "使用 Python 3.12+ 环境。安装后通过 rich_utils 导入；没有独立的 lilt 命令。",
+          "en": "Use a Python 3.12+ environment. Import rich_utils after installation; there is no standalone lilt command."
+        }
+      }
+    ],
+    "docs": "https://github.com/fzf54122/lilt/blob/master/README.md",
     "preserve": [
       "rich_utils",
       "RichToolbox"
