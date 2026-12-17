@@ -2,7 +2,7 @@ Metadata-Version: 2.1
 Name: rich-utils
 Version: 0.1.0
 Summary: A generic APIView base class for FastAPI with Tortoise ORM
-Home-page: https://github.com/fzf54122/rich-utils
+Home-page: https://github.com/fzf54122/lilt
 Author: fzf
 License: UNKNOWN
 Description: # 🎨 Rich Utils
@@ -102,8 +102,8 @@ Description: # 🎨 Rich Utils
         
         ```bash
         # 克隆项目
-        git clone https://github.com/fzf54122/rich-utils.git
-        cd rich-utils
+        git clone https://github.com/fzf54122/lilt.git
+        cd lilt
         
         # 安装依赖
         pip install -e .

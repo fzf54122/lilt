@@ -1,30 +1,10 @@
-# 🎨 Rich Utils
+# 🎨 Lilt
 
-<div align="center">
+**脚本运行时看进度，结束后用表格看结果。**
 
-**一个功能丰富的Rich库工具集合，让命令行界面变得生动多彩**
+Lilt 把 Rich 的常用组件整理成一套 Python 工具。通过 `rich_utils` 里的 `RichToolbox`，可以显示进度、记录错误并汇总结果。不同脚本也能沿用同一套输出格式。
 
-**简体中文** | [English](README.md)
-
-[![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://www.python.org/downloads/)
-[![Rich](https://img.shields.io/badge/Rich-13.0+-purple.svg)](https://rich.readthedocs.io/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-[📖 快速开始](#-快速开始) • [✨ 核心功能](#-核心功能) • [📚 API参考](#-api参考) • [🔧 高级配置](#-高级配置) • [🤝 贡献](#-贡献)
-
-</div>
-
-## 🌟 为什么选择 Rich Utils？
-
-Rich Utils 是一个基于 Rich 库的工具集合，提供了丰富的命令行界面增强功能，让您的命令行应用变得更加美观和易用。
-
-<div align="center">
-
-| 🎨 **色彩丰富** | ⚡ **快速开发** | 📊 **可视化强** | 🛠️ **工具齐全** |
-|:---:|:---:|:---:|:---:|
-| 基于 Rich 库的精美界面 | 统一接口，易于使用 | 多种可视化组件 | 15+ 实用工具 |
-
-</div>
+[产品页](https://fzf54122.github.io/lilt/) · [快速开始](#快速开始) · [API 参考](#api参考) · [English](README.md) · [作品集](https://fzf54122.github.io/)
 
 ## ✨ 核心功能
 
@@ -89,14 +69,14 @@ rich_utils/
     └── math.py                # 数学工具
 ```
 
-## 🚀 快速开始
+## 快速开始
 
 ### ⚡ 安装
 
 ```bash
 # 克隆项目
-git clone https://github.com/fzf54122/lilt-cli.git
-cd rich-utils
+git clone https://github.com/fzf54122/lilt.git
+cd lilt
 
 # 安装依赖
 pip install -e .
@@ -152,7 +132,7 @@ rows = [
 table.handle(headers=headers, rows=rows)
 ```
 
-## 📚 API参考
+## API参考
 
 ### RichToolbox 类
 
@@ -243,11 +223,11 @@ logger.handle("第一条日志").handle("第二条日志", level="warning").hand
 
 ## 📄 许可证
 
-本项目采用MIT许可证 - 详情请查看 [LICENSE](LICENSE) 文件
+本项目采用 MIT 许可证。
 
 ## 💖 致谢
 
 - 感谢 [Rich](https://github.com/Textualize/rich) 提供优秀的命令行富文本库
 - 感谢所有使用和支持这个项目的开发者！
 
-> 🚀 **开始使用**：按照快速开始指南，几分钟内即可体验 Rich Utils 的强大功能！
+> 🚀 **开始使用**：从“快速开始”着手，把可复用的终端组件接进你的项目。

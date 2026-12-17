@@ -1,30 +1,10 @@
-# 🎨 Rich Utils
+# 🎨 Lilt
 
-<div align="center">
+**Show progress while a script runs and a table of results when it finishes.**
 
-**A feature-rich collection of utilities based on the Rich library, making command-line interfaces vivid and colorful**
+Lilt is a Python toolkit built on Rich. Use `RichToolbox` from `rich_utils` to display progress, log errors and summarize results. Reuse the same output format across your command-line tools.
 
-[简体中文](README-zh.md) | **English**
-
-[![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://www.python.org/downloads/)
-[![Rich](https://img.shields.io/badge/Rich-13.0+-purple.svg)](https://rich.readthedocs.io/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-[📖 Quick Start](#-quick-start) • [✨ Core Features](#-core-features) • [📚 API Reference](#-api-reference) • [🔧 Advanced Configuration](#-advanced-configuration) • [🤝 Contributing](#-contributing)
-
-</div>
-
-## 🌟 Why Choose Rich Utils?
-
-Rich Utils is a collection of utilities based on the Rich library, providing rich command-line interface enhancement features that make your command-line applications more beautiful and user-friendly.
-
-<div align="center">
-
-| 🎨 **Rich Colors** | ⚡ **Fast Development** | 📊 **Strong Visualization** | 🛠️ **Comprehensive Tools** |
-|:---:|:---:|:---:|:---:|
-| Beautiful interfaces based on Rich library | Unified interface, easy to use | Multiple visualization components | 15+ practical utilities |
-
-</div>
+[Product page](https://fzf54122.github.io/lilt/) · [Quick start](#quick-start) · [API reference](#api-reference) · [简体中文](README-zh.md) · [Portfolio](https://fzf54122.github.io/)
 
 ## ✨ Core Features
 
@@ -89,14 +69,14 @@ rich_utils/
     └── math.py                # Math utilities
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### ⚡ Installation
 
 ```bash
 # Clone the project
-git clone https://github.com/fzf54122/lilt-cli.git
-cd rich-utils
+git clone https://github.com/fzf54122/lilt.git
+cd lilt
 
 # Install dependencies
 pip install -e .
@@ -152,7 +132,7 @@ rows = [
 table.handle(headers=headers, rows=rows)
 ```
 
-## 📚 API Reference
+## API Reference
 
 ### RichToolbox Class
 
@@ -243,11 +223,11 @@ Contributions are welcome! Please submit Issues and Pull Requests to help improv
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project uses the MIT License.
 
 ## 💖 Acknowledgments
 
 - Thanks to [Rich](https://github.com/Textualize/rich) for providing an excellent command-line rich text library
 - Thanks to all developers who use and support this project!
 
-> 🚀 **Get Started**: Follow the quick start guide to experience the powerful features of Rich Utils in minutes!
+> 🚀 **Get started**: Bring reusable terminal building blocks into your project with the quick-start guide.

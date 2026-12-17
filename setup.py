@@ -21,7 +21,7 @@ setup(
     description="A generic APIView base class for FastAPI with Tortoise ORM",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/fzf54122/lilt-cli",
+    url="https://github.com/fzf54122/lilt",
     classifiers=[
         "Programming Language :: Python :: 3.12",
         "License :: OSI Approved :: MIT License",

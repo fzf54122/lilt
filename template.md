@@ -91,8 +91,8 @@ fast_auto_framework/
 
 ```bash
 # 克隆项目
-git clone git@github.com:fzf54122/fast_generic_api.git
-cd fast_auto_framework
+git clone git@github.com:fzf54122/facet.git
+cd facet
 
 # 安装依赖
 pip install fastapi tortoise-orm pydantic
